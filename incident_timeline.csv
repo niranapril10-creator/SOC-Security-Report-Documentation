@@ -1,0 +1,11 @@
+Time,Event_ID,Security_Event,Source_IP,Severity,Investigation_Finding
+09:10,EVT001,Normal Admin Login,192.168.1.10,Low,Expected Activity
+09:15,EVT002,Failed Admin Login,185.220.101.5,High,Suspicious Authentication
+09:16,EVT003,Repeated Failed Login,185.220.101.5,High,Possible Brute Force
+09:17,EVT004,Multiple Authentication Failures,185.220.101.5,Critical,Priority Investigation
+10:30,EVT006,Suspicious Outbound Connection,203.0.113.45,High,Network Investigation Required
+11:15,EVT008,Malware Detection,198.51.100.23,Critical,Endpoint Investigation Required
+11:20,EVT009,Suspicious File Execution,198.51.100.23,High,Execution Attempt Blocked
+12:30,EVT012,Failed User Login,192.168.1.25,Medium,Authentication Review
+13:05,EVT013,Repeated Login Failure,192.168.1.25,Medium,User Activity Verification
+14:00,EVT014,Malware Activity,198.51.100.23,Critical,Further Investigation Required

@@ -1,0 +1,16 @@
+Event_ID,Timestamp,Source_IP,Event_Type,Username,Status,Severity,Description
+EVT001,2026-12-20 09:10:00,192.168.1.10,Login,admin,Success,Low,Normal administrator login
+EVT002,2026-12-20 09:15:00,185.220.101.5,Login,admin,Failed,High,Repeated failed login attempt
+EVT003,2026-12-20 09:16:00,185.220.101.5,Login,admin,Failed,High,Suspicious login attempt
+EVT004,2026-12-20 09:17:00,185.220.101.5,Login,admin,Failed,Critical,Multiple authentication failures
+EVT005,2026-12-20 10:00:00,192.168.1.15,File Access,user1,Success,Low,Normal file access
+EVT006,2026-12-20 10:30:00,203.0.113.45,Network,unknown,Blocked,High,Suspicious outbound connection
+EVT007,2026-12-20 11:00:00,192.168.1.20,Login,user2,Success,Low,Normal user login
+EVT008,2026-12-20 11:15:00,198.51.100.23,Malware,unknown,Detected,Critical,Malware signature detected
+EVT009,2026-12-20 11:20:00,198.51.100.23,File Access,user2,Blocked,High,Suspicious file execution blocked
+EVT010,2026-12-20 12:00:00,192.168.1.10,Login,admin,Success,Low,Normal administrator activity
+EVT011,2026-12-20 12:30:00,203.0.113.78,Network,unknown,Blocked,Medium,Unusual network traffic
+EVT012,2026-12-20 13:00:00,192.168.1.25,Login,user3,Failed,Medium,Incorrect password entered
+EVT013,2026-12-20 13:05:00,192.168.1.25,Login,user3,Failed,Medium,Repeated login failure
+EVT014,2026-12-20 14:00:00,198.51.100.23,Malware,unknown,Detected,Critical,Malicious file activity detected
+EVT015,2026-12-20 15:00:00,192.168.1.30,File Access,user4,Success,Low,Authorized document access

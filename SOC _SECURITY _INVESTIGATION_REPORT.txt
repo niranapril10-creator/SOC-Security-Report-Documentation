@@ -1,0 +1,884 @@
+SOC SECURITY INVESTIGATION
+& TECHNICAL REPORT
+
+INTERNSHIP PROJECT – 05
+
+Security Report & Documentation
+
+Domain: Cybersecurity – Security Operations Center (SOC)
+
+Prepared By: Niranjana M.
+
+Investigation Environment: Simulated SOC Laboratory
+
+Tools & Technologies:
+• Python
+• Streamlit
+• Pandas
+• Plotly
+• CSV Security Datasets
+
+Project Type: Security Monitoring and Incident Investigation
+
+Report Date: 26 December 2026
+
+
+## 1. EXECUTIVE SUMMARY
+
+This project focuses on security monitoring, event analysis, alert investigation, and incident documentation within a simulated Security Operations Center (SOC) environment.
+
+The primary objective is to demonstrate the fundamental responsibilities of a SOC Analyst in identifying suspicious activities, analyzing security events, classifying alerts, evaluating potential risks, and recommending appropriate security improvements.
+
+A Python-based SOC Security Investigation Dashboard was developed using Streamlit, Pandas, and Plotly. The dashboard provides multiple investigation modules, including security event monitoring, alert analysis, Indicators of Compromise (IOC) investigation, incident timeline visualization, risk assessment, and incident response recommendations.
+
+During the laboratory investigation, 15 simulated security events, 7 security alerts, and 6 indicators of compromise were analyzed.
+
+The investigation covered several security scenarios, including:
+- Repeated failed login attempts indicating a possible brute-force attack.
+- Suspicious outbound network connections.
+- Malware-related detection events.
+- Suspicious file execution attempts.
+- Repeated user authentication failures.
+
+The identified events were classified according to their severity and potential security impact. Critical and high-priority events were assigned greater investigation priority.
+
+Based on the investigation findings, appropriate security recommendations were documented, including Multi-Factor Authentication (MFA), endpoint protection, firewall monitoring, strong password policies, and regular security assessments.
+
+This project demonstrates practical SOC investigation concepts, security documentation techniques, and the importance of continuous security monitoring.
+
+All datasets and investigation scenarios used in this project are simulated for educational purposes. No real organizational security breach or compromise is claimed.
+
+# 2. INVESTIGATION SCOPE AND BACKGROUND
+
+### 2.1 Background
+
+Security Operations Centers (SOCs) play an important role in protecting organizational systems, networks, and sensitive information from cybersecurity threats.
+
+SOC Analysts continuously monitor security events, investigate suspicious activities, analyze alerts, and recommend appropriate incident response measures.
+
+This project was developed as part of a cybersecurity internship to understand the practical workflow of security monitoring and incident investigation.
+
+A simulated SOC laboratory environment was established using Python-based tools and sample security datasets to demonstrate common security monitoring scenarios.
+
+### 2.2 Investigation Scope
+
+The investigation focused on the following areas:
+
+1. Monitoring simulated security events.
+2. Identifying repeated authentication failures.
+3. Analyzing suspicious network activities.
+4. Investigating malware-related alerts.
+5. Reviewing Indicators of Compromise (IOCs).
+6. Classifying security alerts according to severity.
+7. Preparing an incident timeline.
+8. Assessing potential security risks.
+9. Documenting incident response recommendations.
+
+### 2.3 Investigation Objectives
+
+The main objectives were:
+
+- Understand basic SOC monitoring operations.
+- Identify suspicious activities from security event records.
+- Analyze security alerts and their potential causes.
+- Evaluate the severity and possible impact of security events.
+- Develop an interactive SOC investigation dashboard.
+- Prepare structured investigation documentation.
+- Recommend preventive security controls.
+
+### 2.4 Investigation Environment
+
+The investigation was conducted in a simulated laboratory environment using the following components:
+
+- Operating System: Windows
+- Programming Language: Python
+- Dashboard Framework: Streamlit
+- Data Analysis: Pandas
+- Data Visualization: Plotly
+- Dataset Format: CSV
+
+### 2.5 Scope Limitations
+
+This investigation uses simulated security logs and demonstration indicators rather than live organizational security data.
+
+No actual network intrusion, malware infection, or organizational compromise was confirmed.
+
+The findings demonstrate laboratory investigation procedures and should not be interpreted as verified real-world threat intelligence.
+
+# 3. TOOLS AND TECHNOLOGIES USED
+
+The SOC Security Investigation Dashboard was developed using Python and supporting data analysis and visualization technologies.
+
+The following tools and technologies were used during the project.
+
+### 3.1 Python
+
+Python was used as the primary programming language for developing the SOC investigation dashboard and processing security datasets.
+
+### 3.2 Streamlit
+
+Streamlit was used to develop an interactive web-based dashboard for monitoring security events, analyzing alerts, investigating IOCs, and displaying risk assessment results.
+
+### 3.3 Pandas
+
+Pandas was used to load, organize, filter, and analyze security event records stored in CSV files.
+
+### 3.4 Plotly
+
+Plotly was used to create interactive charts and visual representations of security events, alert classifications, and risk distributions.
+
+### 3.5 CSV Datasets
+
+Comma-Separated Values (CSV) files were used to store structured security information.
+
+The project used three primary datasets:
+
+- security_events.csv – Contains 15 simulated security event records.
+- alerts.csv – Contains 7 simulated security alerts.
+- ioc_data.csv – Contains 6 demonstration indicators of compromise.
+
+### 3.6 Visual Studio Code
+
+Visual Studio Code was used as the development environment for writing, editing, and executing the Python application.
+
+### 3.7 GitHub
+
+GitHub will be used to store and publish the completed project source code, datasets, screenshots, and documentation.
+
+### 3.8 Technology Summary
+
+The combination of Python, Streamlit, Pandas, and Plotly provides a simple environment for demonstrating security event analysis and SOC investigation workflows.
+
+# 4. SECURITY MONITORING AND EVENT ANALYSIS
+
+### 4.1 Overview
+
+Security monitoring is an important SOC activity that involves continuously observing system and network events to identify unusual or potentially harmful activities.
+
+In this project, a simulated security event dataset containing 15 records was analyzed using the Python-based SOC dashboard.
+
+Each event was examined based on its timestamp, source IP address, event type, username, status, severity, and description.
+
+### 4.2 Security Events Identified
+
+The investigation identified the following categories of security activities:
+
+1. Authentication Failures:
+Repeated administrator login failures were observed from the same source IP address. This pattern may indicate a possible brute-force attempt.
+
+2. Suspicious Network Activity:
+An unusual outbound network connection was recorded and marked as blocked for further investigation.
+
+3. Malware Detection:
+Malware-related detection events were identified in the simulated monitoring records.
+
+4. Suspicious File Execution:
+An attempt to execute a suspicious file was recorded as blocked.
+
+5. Normal User Activity:
+Several successful login and authorized file access events were also identified.
+
+### 4.3 Security Event Statistics
+
+The analysis produced the following severity distribution:
+
+- Total Security Events: 15
+- Low Severity Events: 5
+- Medium Severity Events: 3
+- High Severity Events: 4
+- Critical Severity Events: 3
+
+These classifications were assigned within the simulated dataset.
+
+### 4.4 Event Analysis Process
+
+The following investigation process was performed:
+
+1. Loaded the security event CSV dataset using Pandas.
+2. Examined event timestamps and source IP addresses.
+3. Identified repeated authentication failures.
+4. Reviewed malware-related detection records.
+5. Examined suspicious network and file activities.
+6. Classified events according to their assigned severity.
+7. Displayed the investigation results through the Streamlit dashboard.
+
+### 4.5 Monitoring Observations
+
+The investigation demonstrated that repeated authentication failures, malware detection events, and unusual network connections require additional analysis.
+
+The dashboard helped organize security records and identify events that deserve investigation priority.
+
+Normal activities were also reviewed to provide context and reduce the possibility of treating every event as malicious.
+
+### 4.6 Investigation Conclusion
+
+The security monitoring exercise demonstrated how structured event analysis can support early identification of suspicious activities.
+
+The combination of event filtering, severity classification, and visual representation improved the investigation workflow.
+
+All observations are based on simulated laboratory records and do not establish a confirmed real-world security incident.
+
+
+# 5. ALERT INVESTIGATION AND CLASSIFICATION
+
+### 5.1 Introduction
+
+Security alert investigation is an important responsibility of a Security Operations Center (SOC) Analyst. It involves reviewing generated alerts, identifying suspicious patterns, determining potential threats, and assigning appropriate investigation priorities.
+
+In this project, a simulated dataset containing seven security alerts was analyzed using the SOC Security Investigation Dashboard.
+
+### 5.2 Alerts Identified
+
+The investigation identified the following security alerts:
+
+1. Brute Force Attack:
+Multiple failed administrator authentication attempts were detected from the same source IP address.
+
+2. Suspicious Outbound Traffic:
+An unusual outbound network connection was recorded and marked for investigation.
+
+3. Malware Detection:
+A malware-related detection alert was generated.
+
+4. Suspicious File Execution:
+A potentially malicious file execution attempt was recorded as blocked.
+
+5. Repeated Login Failure:
+Multiple incorrect password attempts were observed for a user account.
+
+6. Malware Activity:
+Another malware-related detection event was identified.
+
+7. Unusual Network Traffic:
+An unusual network traffic pattern was recorded.
+
+### 5.3 Alert Severity Classification
+
+The seven alerts were classified as follows:
+
+| Severity | Number of Alerts |
+| Critical | 3 |
+| High | 2 |
+| Medium | 2 |
+| Low | 0 |
+
+Critical alerts received the highest investigation priority because of their potential security impact.
+
+### 5.4 Alert Status Analysis
+
+The alert records contained three different investigation statuses:
+
+- Open: 3 alerts
+- Investigating: 2 alerts
+- Resolved: 2 alerts
+
+These statuses represent the recorded laboratory workflow and do not indicate that real-world incidents were resolved.
+
+### 5.5 Investigation Methodology
+
+The following steps were followed:
+
+1. Loaded the alert dataset using Pandas.
+2. Examined alert names, timestamps, and source IP addresses.
+3. Reviewed severity classifications.
+4. Identified repeated authentication failures.
+5. Examined malware-related alerts.
+6. Reviewed suspicious network activities.
+7. Categorized alerts based on their investigation priority.
+
+### 5.6 SOC Analyst Recommendations
+
+Based on the alert analysis, the following actions were recommended:
+
+- Investigate repeated authentication failures.
+- Review administrator account activity.
+- Examine endpoint security records for malware-related alerts.
+- Review firewall and network connection logs.
+- Investigate suspicious file execution attempts.
+- Maintain proper alert documentation.
+- Escalate critical alerts according to incident response procedures.
+
+### 5.7 Conclusion
+
+The alert investigation demonstrated the importance of alert classification, prioritization, and evidence-based analysis in SOC operations.
+
+Proper alert management helps security teams focus on potentially serious events and improve incident response efficiency.
+
+All alerts used in this investigation are simulated laboratory records.
+
+
+# 6. INDICATORS OF COMPROMISE (IOC) ANALYSIS
+
+### 6.1 Introduction
+
+Indicators of Compromise (IOCs) are technical indicators that help security analysts identify potentially suspicious activities and investigate possible security threats.
+
+During this project, six demonstration IOCs were analyzed using the simulated IOC dataset and the SOC Security Investigation Dashboard.
+
+### 6.2 Types of IOCs Identified
+
+The investigation dataset contained the following indicators:
+
+1. IP Address Indicators:
+Source IP addresses associated with repeated authentication failures, suspicious network activity, and malware-related events.
+
+2. File Hash Indicator:
+A demonstration SHA-256 placeholder was included to represent a malware file identification indicator.
+
+3. URL Indicator:
+A reserved demonstration URL was included to illustrate URL-based threat investigation.
+
+### 6.3 IOC Investigation Records
+
+The following indicators were reviewed:
+
+- IOC001: 185.220.101.5 – Associated with repeated login failures.
+- IOC002: 203.0.113.45 – Associated with suspicious network activity.
+- IOC003: 198.51.100.23 – Associated with simulated malware alerts.
+- IOC004: DEMO_SHA256_001 – Demonstration file hash placeholder.
+- IOC005: https://example.invalid/malware-demo – Reserved demonstration URL.
+- IOC006: 203.0.113.78 – Associated with unusual network traffic.
+
+### 6.4 IOC Analysis Process
+
+The following steps were performed:
+
+1. Loaded the IOC dataset using Pandas.
+2. Examined the IOC type and associated values.
+3. Reviewed the threat categories.
+4. Compared IOC records with the security event dataset.
+5. Examined the assigned severity levels.
+6. Organized the indicators for investigation and documentation.
+
+### 6.5 Investigation Observations
+
+The analysis demonstrated how different IOC types can support security investigations.
+
+IP address indicators helped associate suspicious activities with particular event records.
+
+The demonstration hash and URL illustrated how file-based and URL-based indicators can be documented during an investigation.
+
+However, the indicators were not independently validated against external threat intelligence sources.
+
+### 6.6 Security Recommendations
+
+The following recommendations were identified:
+
+- Maintain updated threat intelligence information.
+- Monitor suspicious IP address connections.
+- Use endpoint protection to identify malicious files.
+- Validate file hashes using trusted threat intelligence sources.
+- Inspect suspicious URLs using approved security tools.
+- Maintain an updated IOC database.
+- Correlate IOCs with available security event records.
+
+### 6.7 Conclusion
+
+IOC analysis helps SOC Analysts identify relationships between security events and potentially suspicious indicators.
+
+The investigation demonstrated the importance of collecting, classifying, correlating, and documenting IOCs during security monitoring activities.
+
+All indicators in this project are simulated or demonstration placeholders. They are not verified malicious indicators.
+
+
+# 7. SECURITY INCIDENT TIMELINE ANALYSIS
+
+### 7.1 Introduction
+
+Incident timeline analysis is an important SOC investigation technique used to understand the chronological sequence of security events.
+
+It helps security analysts identify suspicious patterns, correlate related activities, and determine which events require further investigation.
+
+In this project, security event records dated 20 December 2026 were arranged chronologically using their timestamps.
+
+### 7.2 Timeline of Significant Events
+
+The following significant events were identified:
+
+| Time | Event ID | Security Activity | Severity |
+| 09:10 | EVT001 | Normal Administrator Login | Low |
+| 09:15 | EVT002 | Failed Administrator Login | High |
+| 09:16 | EVT003 | Repeated Failed Login | High |
+| 09:17 | EVT004 | Multiple Authentication Failures | Critical |
+| 10:30 | EVT006 | Suspicious Outbound Connection | High |
+| 11:15 | EVT008 | Malware Detection | Critical |
+| 11:20 | EVT009 | Suspicious File Execution Blocked | High |
+| 12:30 | EVT012 | Failed User Login | Medium |
+| 13:05 | EVT013 | Repeated Login Failure | Medium |
+| 14:00 | EVT014 | Malware Activity | Critical |
+
+### 7.3 Timeline Analysis
+
+The investigation identified several important patterns.
+
+1. Authentication Activity:
+
+Repeated administrator login failures occurred within a short period. This pattern may indicate a possible brute-force attempt and requires further authentication log analysis.
+
+2. Network Activity:
+
+An unusual outbound connection was recorded and marked as blocked. Additional firewall and network evidence would be required to determine its origin and purpose.
+
+3. Malware-Related Activity:
+
+Malware detection and suspicious file execution events were recorded. These events require endpoint investigation and verification.
+
+4. Repeated User Authentication Failures:
+
+Two failed login attempts were recorded for the same user account. The activity could be caused by incorrect credentials or suspicious authentication behavior.
+
+### 7.4 Investigation Methodology
+
+The timeline investigation followed these steps:
+
+- Loaded security event records from the CSV dataset.
+- Converted timestamp values into a date-time format.
+- Arranged events in chronological order.
+- Identified significant security activities.
+- Examined repeated events and related source IP addresses.
+- Classified events according to their severity.
+- Documented important observations.
+
+### 7.5 Investigation Findings
+
+The timeline demonstrated that multiple security-related activities occurred throughout the simulated monitoring period.
+
+Repeated authentication failures and malware-related detections were identified as priority investigation areas.
+
+Chronological analysis helped organize the records and understand the sequence of observed activities.
+
+### 7.6 Conclusion
+
+Incident timeline analysis provides useful information for understanding security event sequences and supporting incident investigations.
+
+The timeline developed in this project demonstrates how SOC Analysts can organize security records and identify activities requiring additional investigation.
+
+All events represent simulated laboratory records rather than a confirmed real-world security incident.
+
+
+# 7. SECURITY INCIDENT TIMELINE ANALYSIS
+
+### 7.1 Introduction
+
+Incident timeline analysis is an important SOC investigation technique used to understand the chronological sequence of security events.
+
+It helps security analysts identify suspicious patterns, correlate related activities, and determine which events require further investigation.
+
+In this project, security event records dated 20 December 2026 were arranged chronologically using their timestamps.
+
+### 7.2 Timeline of Significant Events
+
+The following significant events were identified:
+
+| Time | Event ID | Security Activity | Severity |
+| 09:10 | EVT001 | Normal Administrator Login | Low |
+| 09:15 | EVT002 | Failed Administrator Login | High |
+| 09:16 | EVT003 | Repeated Failed Login | High |
+| 09:17 | EVT004 | Multiple Authentication Failures | Critical |
+| 10:30 | EVT006 | Suspicious Outbound Connection | High |
+| 11:15 | EVT008 | Malware Detection | Critical |
+| 11:20 | EVT009 | Suspicious File Execution Blocked | High |
+| 12:30 | EVT012 | Failed User Login | Medium |
+| 13:05 | EVT013 | Repeated Login Failure | Medium |
+| 14:00 | EVT014 | Malware Activity | Critical |
+
+### 7.3 Timeline Analysis
+
+The investigation identified several important patterns.
+
+1. Authentication Activity:
+
+Repeated administrator login failures occurred within a short period. This pattern may indicate a possible brute-force attempt and requires further authentication log analysis.
+
+2. Network Activity:
+
+An unusual outbound connection was recorded and marked as blocked. Additional firewall and network evidence would be required to determine its origin and purpose.
+
+3. Malware-Related Activity:
+
+Malware detection and suspicious file execution events were recorded. These events require endpoint investigation and verification.
+
+4. Repeated User Authentication Failures:
+
+Two failed login attempts were recorded for the same user account. The activity could be caused by incorrect credentials or suspicious authentication behavior.
+
+### 7.4 Investigation Methodology
+
+The timeline investigation followed these steps:
+
+- Loaded security event records from the CSV dataset.
+- Converted timestamp values into a date-time format.
+- Arranged events in chronological order.
+- Identified significant security activities.
+- Examined repeated events and related source IP addresses.
+- Classified events according to their severity.
+- Documented important observations.
+
+### 7.5 Investigation Findings
+
+The timeline demonstrated that multiple security-related activities occurred throughout the simulated monitoring period.
+
+Repeated authentication failures and malware-related detections were identified as priority investigation areas.
+
+Chronological analysis helped organize the records and understand the sequence of observed activities.
+
+### 7.6 Conclusion
+
+Incident timeline analysis provides useful information for understanding security event sequences and supporting incident investigations.
+
+The timeline developed in this project demonstrates how SOC Analysts can organize security records and identify activities requiring additional investigation.
+
+All events represent simulated laboratory records rather than a confirmed real-world security incident.
+
+
+# 8. RISK AND IMPACT ASSESSMENT
+
+### 8.1 Introduction
+
+Risk assessment is an important activity in Security Operations Center (SOC) investigations. It helps identify potential security threats, evaluate their severity, and determine the appropriate response.
+
+In this project, security events and alerts were analyzed to identify potential risks within the simulated laboratory environment.
+
+### 8.2 Risk Classification
+
+The identified activities were classified according to their severity.
+
+| Risk Category | Observed Activity | Priority |
+|---|---|---|
+| Critical | Malware detection and repeated administrator login failures | Immediate Investigation |
+| High | Suspicious outbound network connection and blocked file execution | High |
+| Medium | Repeated user authentication failures and unusual network traffic | Moderate |
+| Low | Normal login and authorized file access | Low |
+
+### 8.3 Potential Security Impact
+
+The following impacts were considered during the assessment:
+
+**1. Unauthorized Account Access**
+
+Repeated authentication failures may indicate attempts to gain unauthorized access to user or administrator accounts.
+
+Potential impact:
+- Unauthorized access to sensitive information.
+- Account compromise.
+- Misuse of administrative privileges.
+
+**2. Malware Infection**
+
+Malware detection events may indicate suspicious software or malicious file activity.
+
+Potential impact:
+- Data theft or modification.
+- System disruption.
+- Unauthorized access to system resources.
+
+**3. Suspicious Network Activity**
+
+Unusual outbound connections may indicate communication with an unknown external destination.
+
+Potential impact:
+- Unauthorized data transfer.
+- Exposure of sensitive information.
+- Possible communication with malicious infrastructure.
+
+**4. Suspicious File Execution**
+
+Blocked file execution may indicate an attempt to run an unauthorized or potentially harmful file.
+
+Potential impact:
+- System instability.
+- Malware execution risk.
+- Unauthorized changes to files.
+
+### 8.4 Risk Prioritization
+
+Based on the simulated event records, the following investigation priorities were established:
+
+| Priority | Security Activity | Recommended Action |
+|---|---|---|
+| 1 | Malware Detection | Investigate the endpoint and verify the detection |
+| 2 | Brute-Force Pattern | Review authentication logs and enable MFA |
+| 3 | Suspicious Network Activity | Examine firewall and network records |
+| 4 | Suspicious File Execution | Investigate the file and related process activity |
+| 5 | Repeated Login Failures | Review account activity and authentication records |
+
+### 8.5 Recommended Security Controls
+
+The following controls are recommended to reduce security risks:
+
+- Enable Multi-Factor Authentication (MFA).
+- Enforce strong password policies.
+- Monitor repeated authentication failures.
+- Maintain updated endpoint protection.
+- Configure appropriate firewall rules.
+- Restrict unnecessary user privileges.
+- Maintain regular and secure backups.
+- Conduct periodic security audits.
+- Review security alerts regularly.
+
+### 8.6 Assessment Limitations
+
+This assessment is based on simulated security events and demonstration indicators. The severity classifications represent preliminary investigation priorities and do not establish that an actual system was compromised.
+
+Further investigation using endpoint, network, authentication, and forensic evidence would be required to confirm the actual impact of any incident.
+
+### 8.7 Conclusion
+
+Risk assessment helps SOC Analysts prioritize security events and recommend suitable protective measures.
+
+The analysis in this project demonstrates how event severity, potential impact, and recommended controls can be documented to support security decision-making.
+
+
+# 9. INCIDENT RESPONSE, CONTAINMENT AND REMEDIATION
+
+### 9.1 Introduction
+
+Incident response is a structured process used by cybersecurity teams to identify, investigate, contain, and recover from security incidents.
+
+A SOC Analyst plays an important role in monitoring security alerts, investigating suspicious activities, documenting findings, and recommending appropriate security actions.
+
+Based on the simulated events identified in this project, a recommended incident response plan was developed.
+
+### 9.2 Incident Response Lifecycle
+
+The investigation follows five major stages.
+
+**1. Identification**
+
+- Monitor security events and alerts.
+- Identify repeated login failures.
+- Review malware detection notifications.
+- Examine suspicious network connections.
+- Identify potentially affected accounts and systems.
+
+**2. Containment**
+
+Recommended actions include:
+
+- Temporarily restrict suspicious account access when justified.
+- Isolate an affected endpoint if malware is confirmed.
+- Block verified malicious network indicators.
+- Preserve relevant logs and investigation evidence.
+
+**3. Eradication**
+
+- Investigate and remove confirmed malicious files.
+- Identify the source of suspicious activity.
+- Remove unauthorized programs or processes.
+- Reset compromised credentials when necessary.
+- Verify that the threat has been eliminated.
+
+**4. Recovery**
+
+- Restore affected systems using trusted recovery procedures.
+- Verify system functionality.
+- Monitor accounts and endpoints for recurring suspicious activity.
+- Confirm that security controls are operating correctly.
+
+**5. Prevention**
+
+- Enable Multi-Factor Authentication.
+- Apply security updates regularly.
+- Configure appropriate firewall rules.
+- Maintain endpoint protection.
+- Conduct regular security awareness training.
+- Review security logs and alerts continuously.
+
+### 9.3 Incident-Specific Response Recommendations
+
+| Identified Activity | Recommended Response |
+|---|---|
+| Repeated Administrator Login Failures | Review authentication logs and enable MFA |
+| Suspicious Outbound Connection | Investigate network traffic and validate the destination |
+| Malware Detection | Investigate the endpoint and quarantine confirmed threats |
+| Suspicious File Execution | Examine file details and related processes |
+| Repeated User Login Failures | Review account activity and verify legitimate access |
+
+### 9.4 Evidence Preservation
+
+Evidence preservation is essential during a security investigation.
+
+The following evidence should be maintained:
+
+- Original security event records.
+- Alert information and timestamps.
+- Relevant source IP addresses.
+- File hashes when available and verified.
+- Screenshots of investigation results.
+- Investigation notes and response actions.
+
+Evidence should be stored securely and protected against unauthorized modification.
+
+### 9.5 Remediation Recommendations
+
+The following improvements are recommended:
+
+1. Implement centralized security log monitoring.
+2. Configure alerts for repeated authentication failures.
+3. Maintain updated antivirus and endpoint detection tools.
+4. Apply the principle of least privilege.
+5. Review firewall and network security configurations.
+6. Maintain regular system backups.
+7. Conduct periodic vulnerability assessments.
+
+### 9.6 Conclusion
+
+The incident response plan demonstrates how SOC Analysts can organize investigation and response activities using a structured lifecycle.
+
+The recommendations in this section are proposed actions based on simulated findings. They were not executed against any real organization or production system.
+
+
+# 10. FINAL INVESTIGATION FINDINGS AND LESSONS LEARNED
+
+### 10.1 Summary of Investigation
+
+The project involved developing a simulated Security Operations Center (SOC) monitoring and investigation dashboard using Python and Streamlit.
+
+A dataset containing 15 security events, 7 alerts, and 6 demonstration indicators was analyzed to understand common cybersecurity activities.
+
+The investigation identified authentication failures, suspicious network activity, malware-related detections, and unusual file execution events.
+
+### 10.2 Key Investigation Findings
+
+The major findings are summarized below:
+
+| Investigation Area | Findings |
+|---|---|
+| Security Events | 15 simulated events analyzed |
+| Critical Events | 3 |
+| High-Severity Events | 4 |
+| Medium-Severity Events | 3 |
+| Low-Severity Events | 5 |
+| Security Alerts | 7 |
+| IOC Records | 6 demonstration indicators |
+| Major Activity | Repeated login failures and malware-related detections |
+
+### 10.3 Important Observations
+
+1. Repeated administrator login failures highlighted the importance of monitoring authentication activities.
+2. Suspicious outbound connections demonstrated the need for network traffic monitoring.
+3. Malware detection events highlighted the importance of endpoint security.
+4. Blocked file execution demonstrated the value of security controls.
+5. Timeline analysis helped organize events and identify related activities.
+6. Risk classification helped prioritize investigation activities.
+
+### 10.4 Lessons Learned
+
+Through this project, the following technical skills and concepts were understood:
+
+- Security event monitoring and analysis.
+- Alert classification based on severity.
+- Basic Indicators of Compromise (IOC) investigation.
+- Chronological incident timeline analysis.
+- Risk identification and prioritization.
+- Incident response lifecycle.
+- Security report preparation and documentation.
+- Development of a basic SOC monitoring dashboard.
+
+The project also demonstrated the importance of maintaining accurate investigation records and supporting conclusions with available evidence.
+
+### 10.5 Project Limitations
+
+The project was developed using simulated CSV datasets.
+
+The investigation does not represent a confirmed real-world cyberattack. The demonstration IOCs were not independently verified through external threat intelligence sources.
+
+The dashboard provides basic monitoring and analysis capabilities rather than a complete enterprise SIEM solution.
+
+### 10.6 Future Improvements
+
+The project can be enhanced through the following improvements:
+
+- Integration with real Windows Event Logs.
+- Automated security alert generation.
+- Real-time log monitoring.
+- Integration with threat intelligence feeds.
+- Advanced detection rules.
+- User authentication and access control.
+- Automated incident reporting.
+- Integration with enterprise SIEM platforms.
+
+### 10.7 Overall Conclusion
+
+This project provided practical exposure to the fundamental activities performed by a Security Operations Center Analyst.
+
+By developing a monitoring dashboard and analyzing simulated security records, the project demonstrated how security events can be investigated, classified, prioritized, and documented.
+
+The project strengthened understanding of SOC workflows, cybersecurity monitoring, incident response, and technical reporting.
+
+
+# 11. PROJECT ARCHITECTURE, DELIVERABLES AND REFERENCES
+
+### 11.1 Project Architecture
+
+The SOC Security Monitoring and Investigation Dashboard was developed using Python and Streamlit.
+
+The project follows a simple data-processing architecture.
+
+**Architecture Workflow:**
+
+1. Data Collection – Security event, alert, and IOC records are stored in CSV files.
+2. Data Processing – Pandas is used to load, organize, and analyze the datasets.
+3. Security Analysis – Events are classified based on their severity and activity.
+4. Visualization – Streamlit and Plotly are used to display dashboards, charts, and investigation results.
+5. Documentation – Findings, timelines, risk assessments, and response recommendations are documented.
+
+**Main Project Components:**
+
+| Component | Description |
+|---|---|
+| app.py | Main Streamlit dashboard application |
+| requirements.txt | Python library dependencies |
+| security_events.csv | Simulated security event records |
+| alerts.csv | Simulated security alert records |
+| ioc_data.csv | Demonstration IOC records |
+| screenshots | Dashboard screenshots |
+| evidence | Investigation findings, timeline, risk assessment and response plan |
+| report | Final technical investigation report |
+
+### 11.2 Project Modules
+
+The dashboard contains the following modules:
+
+1. Overview – Displays a summary of security activities.
+2. Security Events – Displays and analyzes event records.
+3. Alert Analysis – Classifies alerts according to severity and status.
+4. IOC Investigation – Displays demonstration indicators.
+5. Incident Timeline – Presents significant events chronologically.
+6. Risk Assessment – Displays identified risks and priorities.
+7. Incident Response – Presents response stages and recommended security actions.
+
+### 11.3 Project Deliverables
+
+The following deliverables were prepared as part of this internship project:
+
+- Python-based SOC monitoring dashboard.
+- Simulated security event dataset.
+- Security alert dataset.
+- Demonstration IOC dataset.
+- Investigation findings document.
+- Incident timeline records.
+- Risk assessment records.
+- Incident response plan.
+- Dashboard screenshots.
+- Final SOC technical investigation report.
+
+### 11.4 References and Learning Resources
+
+The following resources were used for technical understanding and project development:
+
+1. Python Official Documentation – https://docs.python.org/3/
+2. Streamlit Documentation – https://docs.streamlit.io/
+3. Pandas Documentation – https://pandas.pydata.org/docs/
+4. Plotly Documentation – https://plotly.com/python/
+5. MITRE ATT&CK Framework – https://attack.mitre.org/
+6. NIST Computer Security Incident Handling Guide (SP 800-61 Rev. 2) – https://csrc.nist.gov/pubs/sp/800/61/r2/final
+
+### 11.5 Final Project Statement
+
+The project demonstrates the basic workflow of a Security Operations Center, including security event monitoring, alert analysis, IOC examination, incident timeline preparation, risk assessment, and incident response documentation.
+
+The dashboard and supporting evidence were developed as a simulated laboratory project for educational purposes. The results should not be interpreted as evidence of a confirmed real-world security incident.
+
+The project provided practical experience in applying Python-based tools to cybersecurity monitoring and technical investigation.
+

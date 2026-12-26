@@ -1,0 +1,6 @@
+Risk_ID,Security_Threat,Related_Event,Severity,Likelihood,Potential_Impact,Risk_Level,Recommended_Action
+RISK001,Brute Force Attempt,EVT002-EVT004,Critical,High,Unauthorized Account Access,Critical,Enable MFA and account lockout
+RISK002,Suspicious Network Activity,EVT006,High,Medium,Unauthorized Network Communication,High,Review Firewall Logs
+RISK003,Malware Detection,EVT008-EVT014,Critical,High,System Infection or Data Loss,Critical,Isolate Affected Endpoint if Confirmed
+RISK004,Suspicious File Execution,EVT009,High,Medium,Malicious Code Execution,High,Investigate File and Endpoint Logs
+RISK005,Repeated Login Failure,EVT012-EVT013,Medium,Medium,Potential Account Misuse,Medium,Review Authentication Logs

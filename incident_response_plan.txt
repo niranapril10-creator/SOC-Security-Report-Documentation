@@ -1,0 +1,61 @@
+SOC INCIDENT RESPONSE PLAN
+
+1. INCIDENT IDENTIFICATION
+
+The SOC monitoring environment identified multiple suspicious security events, including repeated authentication failures, suspicious network connections and malware-related alerts.
+
+The events were classified according to their severity and potential impact.
+
+2. CONTAINMENT
+
+Recommended containment measures:
+
+- Review suspicious login attempts.
+- Temporarily disable or restrict compromised accounts if compromise is confirmed.
+- Isolate affected endpoints when malware infection is confirmed.
+- Block malicious network connections after validation.
+- Preserve relevant security logs for investigation.
+
+3. ERADICATION
+
+Recommended eradication measures:
+
+- Identify and remove confirmed malicious files.
+- Perform endpoint security scans.
+- Remove unauthorized applications or processes.
+- Investigate the root cause of the incident.
+- Apply necessary security patches.
+
+4. RECOVERY
+
+Recommended recovery measures:
+
+- Restore affected systems using verified backups when necessary.
+- Reset compromised account credentials.
+- Verify endpoint security status.
+- Monitor systems for recurring suspicious activities.
+- Confirm that essential services operate normally.
+
+5. PREVENTION
+
+Recommended preventive measures:
+
+- Enable Multi-Factor Authentication (MFA).
+- Implement strong password policies.
+- Configure account lockout policies.
+- Maintain updated antivirus and endpoint protection.
+- Monitor network traffic.
+- Conduct regular security awareness training.
+- Perform periodic vulnerability assessments.
+
+6. LESSONS LEARNED
+
+The investigation highlights the importance of continuous security monitoring, effective alert classification and timely incident response.
+
+Repeated authentication failures and malware-related alerts require proper investigation and evidence preservation.
+
+7. FINAL CONCLUSION
+
+An organized incident response process helps security teams reduce potential damage, improve detection capabilities and strengthen organizational security.
+
+All incidents documented in this laboratory exercise are simulated. The recommended response actions are proposed procedures and have not been executed on real organizational systems.

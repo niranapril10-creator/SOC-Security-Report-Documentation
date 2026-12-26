@@ -1,0 +1,8 @@
+Alert_ID,Timestamp,Alert_Name,Source_IP,Severity,Status,Assigned_To,Description
+ALT001,2026-12-20 09:17:00,Brute Force Attack,185.220.101.5,Critical,Open,SOC Analyst,Multiple failed login attempts detected
+ALT002,2026-12-20 10:30:00,Suspicious Outbound Traffic,203.0.113.45,High,Investigating,SOC Analyst,Unusual outbound network connection
+ALT003,2026-12-20 11:15:00,Malware Detection,198.51.100.23,Critical,Open,SOC Analyst,Malware signature detected
+ALT004,2026-12-20 11:20:00,Suspicious File Execution,198.51.100.23,High,Investigating,SOC Analyst,Potentially malicious file execution blocked
+ALT005,2026-12-20 12:30:00,Repeated Login Failure,192.168.1.25,Medium,Resolved,SOC Analyst,Multiple incorrect password attempts
+ALT006,2026-12-20 14:00:00,Malware Activity,198.51.100.23,Critical,Open,SOC Analyst,Repeated malicious file activity
+ALT007,2026-12-20 15:30:00,Unusual Network Traffic,203.0.113.78,Medium,Resolved,SOC Analyst,Unusual traffic pattern identified

@@ -1,0 +1,86 @@
+SOC SECURITY INVESTIGATION – FINDINGS
+
+1. BRUTE FORCE ATTEMPT
+
+Event ID: EVT002, EVT003, EVT004
+Source IP: 185.220.101.5
+Severity: Critical
+
+Observation:
+Three consecutive failed administrator login attempts were recorded within a short period.
+
+Analysis:
+This activity is consistent with a possible brute-force attempt. Further authentication log analysis would be required to confirm the attack.
+
+Recommended Action:
+Review authentication logs, verify administrator account activity, and implement account lockout policies and multi-factor authentication.
+
+2. SUSPICIOUS NETWORK ACTIVITY
+
+Event ID: EVT006
+Source IP: 203.0.113.45
+Severity: High
+
+Observation:
+An unusual outbound network connection was recorded and blocked.
+
+Analysis:
+The event requires investigation to determine whether it represents unauthorized communication.
+
+Recommended Action:
+Review firewall logs, investigate the destination and monitor outbound traffic.
+
+3. MALWARE DETECTION
+
+Event ID: EVT008, EVT014
+Source IP: 198.51.100.23
+Severity: Critical
+
+Observation:
+Two malware-related detection events were recorded.
+
+Analysis:
+The simulated monitoring environment identified repeated malware-related activity.
+
+Recommended Action:
+Review endpoint security logs, quarantine suspicious files when appropriate, and perform an endpoint security scan.
+
+4. SUSPICIOUS FILE EXECUTION
+
+Event ID: EVT009
+Source IP: 198.51.100.23
+Severity: High
+
+Observation:
+A suspicious file execution attempt was blocked.
+
+Analysis:
+The event may indicate an attempt to execute an unauthorized or malicious file.
+
+Recommended Action:
+Review endpoint logs and investigate the associated file.
+
+5. REPEATED LOGIN FAILURE
+
+Event ID: EVT012, EVT013
+Source IP: 192.168.1.25
+Severity: Medium
+
+Observation:
+Two consecutive failed login attempts were recorded for user3.
+
+Analysis:
+This could result from incorrect password entry or suspicious authentication activity.
+
+Recommended Action:
+Review authentication records and verify the activity with the account owner.
+
+OVERALL INVESTIGATION CONCLUSION
+
+The simulated SOC environment identified multiple security events involving authentication failures, suspicious network activity, malware detection and suspicious file execution.
+
+Critical and high-severity alerts require priority investigation.
+
+No confirmed system compromise can be established from these simulated records alone.
+
+All findings are based on laboratory-generated datasets and require additional evidence for real-world incident confirmation.

@@ -1,0 +1,7 @@
+IOC_ID,IOC_Type,IOC_Value,Threat_Category,Severity,First_Detected,Description
+IOC001,IP Address,185.220.101.5,Brute Force,High,2026-12-20 09:15:00,IP associated with repeated failed login attempts in simulated logs
+IOC002,IP Address,203.0.113.45,Suspicious Network Activity,High,2026-12-20 10:30:00,Unusual outbound connection in simulated logs
+IOC003,IP Address,198.51.100.23,Malware Activity,Critical,2026-12-20 11:15:00,Source associated with simulated malware alerts
+IOC004,File Hash,DEMO_SHA256_001,Malware,Critical,2026-12-20 11:15:00,Placeholder hash for laboratory demonstration
+IOC005,URL,https://example.invalid/malware-demo,Phishing,Medium,2026-12-20 12:00:00,Reserved demonstration URL
+IOC006,IP Address,203.0.113.78,Unusual Traffic,Medium,2026-12-20 15:30:00,Unusual network traffic in simulated logs
